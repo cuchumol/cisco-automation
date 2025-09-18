@@ -1,0 +1,7 @@
+---
+vlan:
+  device: null
+  hostname: null
+  name: null
+  vlan_vid: null
+  prefixes: null

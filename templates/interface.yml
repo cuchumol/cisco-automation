@@ -1,0 +1,15 @@
+---
+interface:
+  device: null
+  hostname: null
+  name: null
+  description: null
+  ip: null
+  state: null
+  lag: null
+  mode: null
+  native: null
+  dot1q: null
+  vlan_vid: null
+  vrf: null
+  

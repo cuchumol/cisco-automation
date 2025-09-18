@@ -1,0 +1,44 @@
+cisco-automation/
+│
+├─ arp_tables/
+│   ├─ get_arp_table.py          # Get device arp table   
+├─ parse_config.py               # Parses device configs and exports to Excel
+├─ port_status_description.py    # Collects port status and descriptions
+├─ collect_arp_table.py          # Aggregates ARP tables from all devices
+├─ templates/                    # YAML templates for parsing configs
+│   ├─ interface.yml
+│   ├─ vlan.yml
+│   ├─ prefix.yml
+│   └─ line_vty.yml
+├─ tables/                       # Output Excel files
+├─ config/
+│   └─ config.py                 # Device list
+└─ requirements.txt              # Python dependencies
+  
+  
+### parse_config.py
+  
+Parses device configurations and extracts:    
+- Interfaces: name, description, IP, VLAN, state, LAG, mode, VLAN, VRF  
+- VLANs and their prefixes  
+- Line VTY and access-lists  
+  
+Output: Excel file in tables/ folder with separate sheets: Interfaces, VLANs, Prefixes, Line VTY.
+  
+Usage: python parse_devices.py  
+  
+### get_combined_arp_table.py  
+  
+Collects ARP tables from all devices and aggregates them into a single Excel file.  
+  
+Output: tables/arp_table.xlsx containing IP, MAC, and associated interface for all devices.  
+  
+Usage: python get_combined_arp_table.py  
+
+### get_interface_status.py
+  
+Collects interface status and description across all devices.   
+  
+Output: Excel or CSV file with device, interface, status, and description.  
+  
+Usage: python get_interface_status.py  

@@ -1,0 +1,10 @@
+---
+prefix:
+  device: null
+  hostname: null
+  prefix: null
+  vlan: null
+  interface: null
+  vrf: null
+  state: null
+  dot1q: null
