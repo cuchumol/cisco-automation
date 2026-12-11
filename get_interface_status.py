@@ -99,7 +99,7 @@ def get_df_interfaces(ip_address, user, password):
 
 if __name__ == "__main__":
     user = input('Username: ')
-    password = getpass.getpass('Password: ')
+    password = getpass('Password: ')
 
     if input('Continue(y/n)? ').lower() == 'y':
 
